@@ -1,0 +1,6 @@
+Student_ID,Student_Name,Total_Classes,Classes_Attended,Attendance_Percentage,Risk_Level
+101,Anna,50,42,84.0,Safe
+102,John,50,30,60.0,Medium Risk
+103,Riya,50,47,94.0,Safe
+104,Aman,50,25,50.0,High Risk
+105,Sneha,50,38,76.0,Safe
